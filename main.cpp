@@ -8,6 +8,7 @@
 
 int main() {
   std::setlocale(LC_ALL, "");
+  std::system("chcp 1251 > nul");
   std::srand(static_cast<unsigned int>(std::time(nullptr)));
 
   int menu_item = -1;
@@ -60,7 +61,11 @@ int main() {
         FileProcessor::GetMinMaxRange(5000, min_limit, max_limit);
         int side =
             FileProcessor::GetIntInRange("Размер матрицы (1-50): ", 1, 50);
-
+        if (amount > side * side) {
+          std::cout << "Количество чисел превышает размер матрицы\n";
+          amount = FileProcessor::GetIntInRange(
+            "Введите количество чисел повторно: ", 1, side * side);
+        }
         if (FileProcessor::CreateRandomBinFile(
             path, amount, min_limit, max_limit)) {
           FileProcessor::RunSecondTask(path, side);
@@ -103,9 +108,9 @@ int main() {
           break;
         }
         int line_count =
-            FileProcessor::GetIntInRange("Количество строк (1-20): ", 1, 20);
+            FileProcessor::GetIntInRange("Количество строк (1-50): ", 1, 50);
         int col_count =
-            FileProcessor::GetIntInRange("Чисел в строке (1-20): ", 1, 20);
+            FileProcessor::GetIntInRange("Чисел в строке (1-50): ", 1, 50);
         int min_limit = 0;
         int max_limit = 0;
         FileProcessor::GetMinMaxRange(5000, min_limit, max_limit);

@@ -1,4 +1,4 @@
-#include "file_processor.h"
+﻿#include "file_processor.h"
 
 #include <cstddef>
 #include <cstdlib>
@@ -66,6 +66,7 @@ void FileProcessor::RunSecondTask(const std::string& path, int side) {
   if (!LoadSquareMatrix(path, table)) {
     return;
   }
+  ShowBinFile(path);
   std::cout << "Матрица:\n";
   DisplayMatrix(table);
   int nearest_sum = 0;

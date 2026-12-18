@@ -17,6 +17,7 @@ class FileProcessor {
   static bool CreateRandomBinFile(const std::string& path, int amount,
                                   int min_limit, int max_limit);
   static void ShowBinFile(const std::string& path);
+  static void ShowTxtFile(const std::string& path);
   static bool CreateToysBinFile(const std::string& path);
   static bool CreateColumnTxtFile(const std::string& path, int amount,
                                   int min_limit, int max_limit);

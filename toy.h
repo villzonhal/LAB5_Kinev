@@ -1,4 +1,4 @@
-#ifndef TOY_H_
+﻿#ifndef TOY_H_
 #define TOY_H_
 
 struct ToyInfo {

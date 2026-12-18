@@ -150,6 +150,23 @@ void FileProcessor::ShowBinFile(const std::string& path) {
   std::cout << '\n';
 }
 
+void FileProcessor::ShowTxtFile(const std::string& path) {
+  std::ifstream in_file(path);
+  if (!in_file.is_open()) {
+    std::cout << "Не удалось открыть файл " << path << '\n';
+    return;
+  }
+
+  std::cout << "Содержимое файла " << path << ":\n";
+
+  std::string line;
+  while (std::getline(in_file, line)) {
+    std::cout << line << '\n';
+  }
+
+  in_file.close();
+}
+
 bool FileProcessor::CreateToysBinFile(const std::string& path) {
   int amount = GetIntInRange("Количество игрушек (1-100): ", 1, 100);
   std::ofstream out_file(path, std::ios::binary);

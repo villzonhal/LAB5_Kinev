@@ -30,5 +30,6 @@ void FileProcessor::RunFifthTask(const std::string& path) {
   if (!CountOddValues(path, odd_count)) {
     return;
   }
+  ShowTxtFile(path);
   std::cout << "Количество нечётных чисел: " << odd_count << '\n';
 }

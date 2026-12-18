@@ -41,6 +41,7 @@ void FileProcessor::RunFourthTask(const std::string& path) {
   if (!GetMinAndMax(path, min_num, max_num)) {
     return;
   }
+  ShowTxtFile(path);
   std::cout << "Минимум: " << min_num << ", максимум: " << max_num << '\n';
   std::cout << "Произведение: " << min_num * max_num << '\n';
 }

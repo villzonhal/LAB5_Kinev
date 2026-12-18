@@ -17,6 +17,10 @@ bool FileProcessor::FilterToysForAges(const std::string& path,
   }
   ToyInfo item = {};
   while (in_file.read(reinterpret_cast<char*>(&item), sizeof(item))) {
+    std::cout << item.title << ", цена: " << item.cost
+      << ", возраст: " << item.age_from
+      << '-' << item.age_to << '\n';
+
     if (item.age_from <= 4 && item.age_to >= 10) {
       titles.push_back(item.title);
     }
