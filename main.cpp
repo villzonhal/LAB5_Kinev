@@ -64,7 +64,7 @@ int main() {
         if (amount > side * side) {
           std::cout << "Количество чисел превышает размер матрицы\n";
           amount = FileProcessor::GetIntInRange(
-            "Введите количество чисел повторно: ", 1, side * side);
+              "Введите количество чисел повторно: ", 1, side * side);
         }
         if (FileProcessor::CreateRandomBinFile(
             path, amount, min_limit, max_limit)) {
