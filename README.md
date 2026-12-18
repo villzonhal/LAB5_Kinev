@@ -150,7 +150,3 @@
 <img width="812" height="97" alt="image" src="https://github.com/user-attachments/assets/6d43668d-e935-4076-966d-7d675fd2bb4a" />
 
 <img width="1243" height="175" alt="image" src="https://github.com/user-attachments/assets/7cbfbc71-329a-4248-8b57-3d60c9986799" />
-
- строки.
-
-![Результат выполнения задания 6](images/task6.png)
